@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNOVA</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">TECHNOVA</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#product">Product</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Resourses</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Blogs</a></li>
+                            <li><a class="dropdown-item" href="#">Support</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <div class="ms-lg-3 mt-3 mt-lg-0"></div>
+                <button class="btn btn-outline-light me-2" data-bs-toggle="modal"
+                    data-bs-target="#loginModal">Login</button>
+                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">Sign Up</button>
+            </div>
+        </div>
+        </div>
+    </nav>
+    <!--Login Modal-->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true" data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Login</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" placeholder="Enter password">
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Login</button>
+                    </form>
+                </div>
+                 <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                      
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Signup Modal-->
+
+    <div class="modal fade" id="signupModal" tabindex="-1" aria-hidden="true" data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Create Account</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your full name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" placeholder="Create password">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" placeholder="Confirm password">
+                        </div>
+
+                        <button type="submit" class="btn btn-success w-100">Sign Up</button>
+                    </form>
+                </div>
+                 <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                      
+                    </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!--Carousel-->
+    <div id="hero" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+                    class="d-block w-100 img-fluid">
+                <div class="carousel-caption">
+                    <h1>Innovative Tech Solutions</h1>
+                    <p>Helping bussiness grow with software</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1600&q=80"
+                    class="d-block w-100 img-fluid">
+                <div class="carousel-caption">
+                    <h1>Cloud & AI Systems</h1>
+                    <p>Fast, secure and scalable</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" data-bs-target="#hero" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" data-bs-target="#hero" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!--alert-->
+    <div class="container mt-4">
+        <div class="alert alert-success alert-dismissible fade show">
+            <strong>New!</strong> AI Cloud Platform launched
+            <button class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    </div>
+
+    <!--about-->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKLIP0jsQJbEEyrpIZcf-BTfkuKiNj1rHGcWaHWGCc9A&s=10"
+                        class="img-fluid rounded shadow about-img">
+                </div>
+
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <h2 class="fw-bold">About TechNova</h2>
+                    <p class="text-muted">
+                        TechNova build modern software, cloud and AI solutions for bussinesses.
+                    </p>
+
+                    <button class="btn btn-primary">Learn More</button>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Services-->
+
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Our Services</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://static.vecteezy.com/system/resources/thumbnails/072/929/774/small/a-finger-touches-a-digital-screen-displaying-a-web-development-interface-with-icons-representing-coding-cloud-computing-database-and-website-design-symbolizing-innovation-and-technological-advancement-photo.jpg"
+                            class="card-img-top service-img">
+                        <div class="card-body">
+                            <h5>Web Development</h5>
+                            <p>Modern responsive websites</p>
+                            <p>Secure cloud infrastructure</p>
+                            <a class="btn btn-primary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGpIsxz3RGYBQX2Tt39oy0_hXe2A8Dn9iS8fawEjZUEA&s=10"
+                            class="card-img-top service-img">
+                        <div class="card-body">
+                            <h5>Cyber Security</h5>
+                            <p>Protect your data</p>
+                            <a class="btn btn-primary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkl-Mx8DHVmF0Q-BuBcHXIaGEE-hmvuyHpOvFiwyKWQA&s=10"
+                            class="card-img-top service-img">
+                        <div class="card-body">
+                            <h5>Cloud Solutions</h5>
+                            <p>Secure cloud infrastructure</p>
+                            <a class="btn btn-primary">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--product-->
+    <section id="product" class="py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Featured Product</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card-prod h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1000&q=80"
+                            class="card-img-top product-img">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">NEW</span>
+                            <h5>Cloud CRM</h5>
+                            <p>Manage customers easily</p>
+                            <button class="btn btn-outline-primary">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card-prod shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1000&q=80"
+                            class="card-img-top product-img">
+                        <div class="card-body">
+                            <span class="badge bg-danger mb-2">AI</span>
+                            <h5>AI Analytics</h5>
+                            <p>Smart business </p>
+                            <button class="btn btn-outline-primary">Buy Now</button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--progress-->
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-4">Our Skills</h2>
+            <h6>Web Development</h6>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-success" style="width:85%">85%</div>
+            </div>
+
+            <h6>Cloud Computing</h6>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-primary" style="width:80%">80%</div>
+            </div>
+
+            <h6>Cyber Security</h6>
+            <div class="progress mb-3">
+                <div class="progress-bar bg-danger" style="width:75%">75%</div>
+            </div>
+        </div>
+    </section>
+
+    <!--pricing-->
+    <section class="py-5">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Choose Plan</h2>
+
+            <div class="btn-group mb-4">
+                <button class="btn btn-outline-primary">Basic</button>
+                <button class="btn btn-primary">Standard</button>
+                <button class="btn btn-outline-primary">Premium</button>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-4">
+                        <h4>Basic</h4>
+                        <h2>₹499</h2>
+                        <p>For beginners</p>
+                        <button class="btn btn-primary">Buy</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-4">
+                        <h4>Standard</h4>
+                        <h2>₹999</h2>
+                        <p>Best for business</p>
+                        <button class="btn btn-primary">Buy</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-4">
+                        <h4>Premium</h4>
+                        <h2>₹1499</h2>
+                        <p>Advanced features</p>
+                        <button class="btn btn-primary">Buy</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Testimonials-->
+
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Testinomials</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card-test p-4 shadow-sm">
+                        <p>"TechNova helped us to grow fast with amazing solutions."</p>
+                        <h6>- Rahul Sharma</h6>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card-test p-4 shadow-sm">
+                        <p>"Great team and excellent support."</p>
+                        <h6>- Riya Singh</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--contact-->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-4">Contact Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+
+                    <form>
+                        <input type="text" class="form-control mb-3" placeholder="Name">
+                        <input type="email" class="form-control mb-3" placeholder="Email">
+                        <textarea class="form-control mb-4" rows="5" placeholder="Message"></textarea>
+                        <button class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--footer-->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container ">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h4 class="fw-bold">TechNova</h4>
+                    <p>
+                        Building future technology solutions.
+                    </p>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#product">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Contact</h5>
+                    <p>Email:info@technova.com</p>
+                    <p>Phone: +91 8738992586</p>
+                    <p>Lucknow, India</p>
+                </div>
+            </div>
+
+            <hr>
+            <div class="text-center">
+                @ 2026 All Rights Reserved
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    
+</body>
+
+</html>
